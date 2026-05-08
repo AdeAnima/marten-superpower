@@ -1,0 +1,17 @@
+{
+  "name": "marten-superpower",
+  "version": "0.1.0",
+  "description": "Personal feature-development workflow chain extending superpowers with dedicated research and multi-subagent review phases",
+  "author": {
+    "name": "Martin Westphal",
+    "email": "martin@westphal.pw"
+  },
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "feature-development",
+    "research",
+    "review",
+    "superpowers"
+  ]
+}
