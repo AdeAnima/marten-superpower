@@ -1,0 +1,30 @@
+{
+  "name": "marten-superpower-marketplace",
+  "description": "Marketplace for Martin Westphal's personal Claude Code workflow plugin",
+  "owner": {
+    "name": "Martin Westphal",
+    "email": "martin@westphal.pw"
+  },
+  "plugins": [
+    {
+      "name": "marten-superpower",
+      "description": "Personal 7-phase development workflow extending superpowers with research and multi-subagent review phases",
+      "version": "0.1.0",
+      "source": "./",
+      "author": {
+        "name": "Martin Westphal",
+        "email": "martin@westphal.pw"
+      },
+      "homepage": "https://github.com/AdeAnima/marten-superpower",
+      "repository": "https://github.com/AdeAnima/marten-superpower",
+      "license": "MIT",
+      "keywords": [
+        "workflow",
+        "feature-development",
+        "research",
+        "review",
+        "superpowers"
+      ]
+    }
+  ]
+}
